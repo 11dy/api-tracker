@@ -5,5 +5,5 @@
 | 매체 | 건수 | 최근 공지 |
 |---|---|---|
 | [google_ads](google_ads/README.md) | 9 | 2026-11-11 [v26.2 (2026-11-11)](google_ads/2026/11/2026-11-11-v26.2.md) |
-| [kakao_devtalk](kakao_devtalk/README.md) | 20 | 2026-11-23 [카카오비즈니스 파트너 개인정보처리방침 개정 안내 (26.11.30)](kakao_devtalk/2026/11/2026-11-23-카카오비즈니스-파트너-개인정보처리방침-개정-안내-26.11.30.md) |
+| [kakao_devtalk](kakao_devtalk/README.md) | 22 | 2026-12-02 [비즈니스 사용자 정보 조회 API 지원 종료 안내](kakao_devtalk/2026/12/2026-12-02-비즈니스-사용자-정보-조회-api-지원-종료-안내.md) |
 | [naver_searchad](naver_searchad/README.md) | 6 | 2026-11-26 [Release Note](naver_searchad/2026/11/2026-11-26-release-note.md) |
